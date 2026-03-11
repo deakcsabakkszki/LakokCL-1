@@ -38,5 +38,31 @@ namespace LakokCL_1
             this.lakasMerete = int.Parse(sor.Split(",")[4]);
             this.tartozas = int.Parse(sor.Split(",")[5]);
         }
+
+        public bool Tartozik()
+        {
+            if (tartozas == 0)
+                return false;
+            else
+                return true;
+        }
+
+        public bool TulZsufolt()
+        {
+            double maxLakokSzama = (lakasMerete - 40) / 4.0;
+            if (maxLakokSzama >= lakokSzama)
+            {
+                return false;
+            }
+            else
+            {
+                return true;
+            }
+        }
+
+        //public override string? ToString()
+        //{
+        //    return $"";
+        //}
     }
 }
